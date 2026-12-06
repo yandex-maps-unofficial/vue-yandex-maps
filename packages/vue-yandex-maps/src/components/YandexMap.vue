@@ -285,7 +285,7 @@ onMounted(async () => {
 
     watch(() => props.cursorGrab, setupCursorGrab, { immediate: true });
 
-    if (!yandexMapIsLoaded.value) {
+    if (yandexMapLoadStatus.value !== 'loaded') {
         if (yandexMapSettings.value.initializeOn === 'onComponentMount') {
             try {
                 await initYmaps();

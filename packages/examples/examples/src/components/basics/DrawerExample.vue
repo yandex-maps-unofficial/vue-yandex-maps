@@ -95,8 +95,8 @@ import type { Position, VerticalTriggerPosition, HorizontalTriggerPosition } fro
 
 const open = ref(true);
 const position = ref<Position>('left');
-const verticalTriggerPosition = ref <VerticalTriggerPosition>('center');
-const horizontalTriggerPosition = ref <HorizontalTriggerPosition>('center');
+const verticalTriggerPosition = ref<VerticalTriggerPosition>('center');
+const horizontalTriggerPosition = ref<HorizontalTriggerPosition>('center');
 const onOpenChange = (value: boolean) => {
     open.value = !value;
 };

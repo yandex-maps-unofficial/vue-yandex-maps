@@ -47,6 +47,8 @@ const _default: NuxtModule<ModuleOptions> = defineNuxtModule<ModuleOptions>({
         if (!nuxt.options.runtimeConfig) {
             nuxt.options.runtimeConfig = {
                 // @ts-expect-error Types error
+                app: {},
+                // @ts-expect-error Types error
                 public: {},
             };
         }

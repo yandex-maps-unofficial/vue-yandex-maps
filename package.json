@@ -18,30 +18,30 @@
     },
     "dependencies": {
         "examples": "workspace:^",
-        "puppeteer": "25.17.0",
+        "puppeteer": "26.0.0",
         "vue-yandex-maps": "workspace:^"
     },
     "devDependencies": {
-        "@stylistic/eslint-plugin": "5.10.0",
-        "@types/node": "26.6.6",
-        "@typescript-eslint/eslint-plugin": "8.72.2",
-        "@typescript-eslint/parser": "8.72.2",
-        "eslint": "10.14.0",
-        "eslint-plugin-import-x": "4.18.1",
-        "eslint-plugin-vue": "10.12.1",
+        "@stylistic/eslint-plugin": "6.0.1",
+        "@types/node": "26.6.11",
+        "@typescript-eslint/eslint-plugin": "8.74.0",
+        "@typescript-eslint/parser": "8.74.0",
+        "eslint": "10.16.0",
+        "eslint-plugin-import-x": "4.19.0",
+        "eslint-plugin-vue": "10.13.0",
         "typescript": "6.0.3",
-        "vite": "8.3.8",
-        "vitepress": "2.0.0-alpha.21",
-        "vue": "^3.6.0-rc.15",
-        "vue-eslint-parser": "10.4.2"
+        "vite": "8.4.1",
+        "vitepress": "1.6.4",
+      "vue": "^3.6.0-rc.15",
+        "vue-eslint-parser": "10.5.1"
     },
-    "resolutions": {
-        "vue": "3.6.0-rc.10",
-        "@vue/compiler-sfc": "3.6.0-rc.10"
-    },
+  "resolutions": {
+    "vue": "3.6.0-rc.15",
+    "@vue/compiler-sfc": "3.6.0-rc.15"
+  },
     "workspaces": [
         "packages/*",
         "packages/examples/*"
     ],
-    "packageManager": "yarn@4.17.1"
+    "packageManager": "yarn@4.19.0"
 }

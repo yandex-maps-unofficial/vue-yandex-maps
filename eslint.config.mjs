@@ -18,9 +18,24 @@ const baseRules = {
         'warn',
         'always',
     ],
-    'stylistic/object-curly-spacing': [
-        'warn',
-        'always',
+    'stylistic/list-style': [
+        'error',
+        {
+            empty: 'never',
+            singleLine: {
+                spacing: 'never',
+            },
+            multiLine: {
+                minItems: 0,
+            },
+            overrides: {
+                '{}': {
+                    singleLine: {
+                        spacing: 'always',
+                    },
+                },
+            },
+        },
     ],
     'no-console': 'off',
     'no-void': ['error', { allowAsStatement: true }],
@@ -63,9 +78,6 @@ const baseRules = {
     'import/first': 'error',
     'import/newline-after-import': 'error',
     'import/order': 'off',
-    'stylistic/array-bracket-newline': ['error', 'consistent'],
-    'stylistic/array-bracket-spacing': 'error',
-    'stylistic/array-element-newline': ['error', 'consistent'],
     'stylistic/arrow-parens': ['error', 'as-needed'],
     'stylistic/arrow-spacing': 'error',
     'stylistic/block-spacing': 'error',
@@ -74,8 +86,6 @@ const baseRules = {
     'stylistic/computed-property-spacing': 'error',
     'stylistic/dot-location': ['error', 'property'],
     'stylistic/eol-last': 'error',
-    'stylistic/function-call-argument-newline': ['error', 'consistent'],
-    'stylistic/function-paren-newline': ['error', 'consistent'],
     'stylistic/implicit-arrow-linebreak': 'error',
     'stylistic/key-spacing': 'error',
     'stylistic/keyword-spacing': 'error',
@@ -88,17 +98,6 @@ const baseRules = {
     'stylistic/no-multiple-empty-lines': 'error',
     'stylistic/no-trailing-spaces': 'error',
     'stylistic/no-whitespace-before-property': 'error',
-    'stylistic/object-curly-newline': [
-        'error', {
-            multiline: true,
-            consistent: true,
-        },
-    ],
-    'stylistic/object-property-newline': [
-        'error', {
-            allowAllPropertiesOnSameLine: true,
-        },
-    ],
     'stylistic/one-var-declaration-per-line': 'error',
     'stylistic/operator-linebreak': ['error', 'after', {
         overrides: { '|': 'before', '?': 'before', ':': 'before' },
@@ -125,22 +124,28 @@ const baseRules = {
     'stylistic/wrap-iife': 'error',
     'stylistic/member-delimiter-style': 'error',
     'vue/component-name-in-template-casing': [
-        'error', 'kebab-case', {
+        'error',
+        'kebab-case',
+        {
             registeredComponentsOnly: false,
         },
     ],
     'vue/script-indent': [
-        'warn', 4, {
+        'warn',
+        4,
+        {
             baseIndent: 0,
             switchCase: 1,
             ignores: [],
         },
     ],
     'vue/html-indent': [
-        'warn', 4,
+        'warn',
+        4,
     ],
     'vue/html-closing-bracket-newline': [
-        'error', {
+        'error',
+        {
             singleline: 'never',
             multiline: 'always',
         },
@@ -148,7 +153,8 @@ const baseRules = {
     'vue/no-unused-components': 'warn',
     'vue/no-unused-vars': 'warn',
     'vue/no-unused-properties': [
-        'error', {
+        'error',
+        {
             groups: ['setup', 'data', 'computed', 'methods'],
         },
     ],
@@ -156,7 +162,8 @@ const baseRules = {
     'vue/no-v-html': 'off',
     'vue/require-default-prop': 'off',
     'vue/html-closing-bracket-spacing': [
-        'error', {
+        'error',
+        {
             startTag: 'never',
             endTag: 'never',
             selfClosingTag: 'never',
@@ -164,7 +171,8 @@ const baseRules = {
     ],
     'vue/attributes-order': ['warn', { alphabetical: true }],
     'vue/valid-v-slot': [
-        'error', {
+        'error',
+        {
             allowModifiers: true,
         },
     ],
@@ -175,7 +183,8 @@ const baseRules = {
     'vue/next-tick-style': 'error',
     'vue/no-duplicate-attr-inheritance': 'error',
     'vue/no-potential-component-option-typo': [
-        'error', {
+        'error',
+        {
             presets: ['all'],
         },
     ],
@@ -195,14 +204,16 @@ const baseRules = {
     'vue/prefer-true-attribute-shorthand': 'error',
     'vue/v-for-delimiter-style': 'error',
     'vue/block-lang': [
-        'error', {
+        'error',
+        {
             script: {
                 lang: 'ts',
             },
         },
     ],
     'vue/block-order': [
-        'error', {
+        'error',
+        {
             order: ['template', 'script', 'style'],
         },
     ],
@@ -211,17 +222,21 @@ const baseRules = {
     'vue/require-name-property': 'error',
     'vue/require-explicit-emits': 'error',
     'vue/v-on-event-hyphenation': [
-        'error', 'never', {
+        'error',
+        'never',
+        {
             autofix: true,
         },
     ],
     'vue/no-mutating-props': [
-        'error', {
+        'error',
+        {
             shallowOnly: true,
         },
     ],
     'vue/require-macro-variable-name': [
-        'error', {
+        'error',
+        {
             defineProps: 'props',
             defineEmits: 'emit',
             defineSlots: 'slots',
@@ -234,14 +249,16 @@ const baseRules = {
     'vue/require-typed-object-prop': 'error',
     'vue/no-deprecated-model-definition': 'error',
     'vue/match-component-file-name': [
-        'error', {
+        'error',
+        {
             extensions: ['vue'],
             shouldMatchCase: true,
         },
     ],
     'vue/define-emits-declaration': 'off',
     'vue/define-macros-order': [
-        'error', {
+        'error',
+        {
             order: ['defineOptions', 'defineProps', 'defineEmits', 'defineSlots', 'defineModel'],
             defineExposeLast: true,
         },
@@ -371,7 +388,8 @@ const tsRules = {
     '@typescript-eslint/no-import-type-side-effects': 'error',
     '@typescript-eslint/consistent-type-imports': 'error',
     '@typescript-eslint/ban-ts-comment': [
-        'error', {
+        'error',
+        {
             'ts-nocheck': false,
         },
     ],
@@ -425,7 +443,10 @@ export default [
     },
     {
         files: [
-            '**/pages/**/*.vue', '**/layouts/**/*.vue', '**/app.vue', '**/error.vue',
+            '**/pages/**/*.vue',
+            '**/layouts/**/*.vue',
+            '**/app.vue',
+            '**/error.vue',
         ],
         rules: {
             'vue/match-component-file-name': 'off',
@@ -448,6 +469,6 @@ export default [
         },
     },
     {
-        ignores: ['**/nuxt2-plugin.js', '**/dist', '**/.nuxt', '**/docs/.vitepress'],
+        ignores: ['**/nuxt2-plugin.js', '**/dist', '**/.nuxt', '**/.output', '**/docs/.vitepress'],
     },
 ];
