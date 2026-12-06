@@ -35,7 +35,8 @@ createYmapsOptions({
 
 <style>
 .vue-yandex-maps-wrapper {
-  margin-top: 20px
+  margin-top: 20px;
+  font-size: 13px;
 }
 
 .vue-yandex-maps-wrapper * {

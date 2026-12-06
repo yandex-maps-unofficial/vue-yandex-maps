@@ -7,27 +7,27 @@ import { Cartesian as CartesianClass } from '@yandex/ymaps3-cartesian-projection
 /**
  * @deprecated Use import from @yandex/ymaps3-world-utils
  */
-export async function worldToPixels(...args: ArgsType<typeof WorldUtils.worldToPixels>): Promise<ReturnType<typeof WorldUtils.worldToPixels>> {
+export function worldToPixels(...args: ArgsType<typeof WorldUtils.worldToPixels>): ReturnType<typeof WorldUtils.worldToPixels> {
     return worldToPixelsImpl(...args);
 }
 
 /**
  * @deprecated Use import from @yandex/ymaps3-world-utils
  */
-export async function pixelsToWorld(...args: ArgsType<typeof WorldUtils.pixelsToWorld>): Promise<ReturnType<typeof WorldUtils.pixelsToWorld>> {
+export function pixelsToWorld(...args: ArgsType<typeof WorldUtils.pixelsToWorld>): ReturnType<typeof WorldUtils.pixelsToWorld> {
     return pixelsToWorldImpl(...args);
 }
 
 /**
  * @deprecated Use import from @yandex/ymaps3-web-mercator-projection
  */
-export async function WebMercator(): Promise<typeof WebMercatorClass> {
+export function WebMercator(): typeof WebMercatorClass {
     return WebMercatorClass;
 }
 
 /**
  * @deprecated Use import from @yandex/ymaps3-cartesian-projection
  */
-export async function Cartesian(): Promise<typeof CartesianClass> {
+export function Cartesian(): typeof CartesianClass {
     return CartesianClass;
 }
