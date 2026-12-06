@@ -85,7 +85,8 @@ export default defineComponent({
         }
 
         interface Entity {
-            state: RenderPointArgs; entity: RulerPoint;
+            state: RenderPointArgs;
+            entity: RulerPoint;
         }
 
         const previewPoint = ref<HTMLDivElement | null>(null);

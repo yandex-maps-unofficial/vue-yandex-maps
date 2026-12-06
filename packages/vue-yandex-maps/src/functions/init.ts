@@ -2,9 +2,12 @@ import { watch } from 'vue';
 import {
     isYandexMapReadyToInit,
     YandexMapException,
-    yandexMapIsLoaded, yandexMapLoadError,
-    yandexMapLoadStatus, yandexMapScript,
-    yandexMapSettings, yandexMapYmaps3,
+    yandexMapIsLoaded,
+    yandexMapLoadError,
+    yandexMapLoadStatus,
+    yandexMapScript,
+    yandexMapSettings,
+    yandexMapYmaps3,
 } from '../utils/init.ts';
 import type { DefProductSettings, YandexMapPluginSettings } from '../utils/init.ts';
 import { throwException } from '../utils/system.ts';
