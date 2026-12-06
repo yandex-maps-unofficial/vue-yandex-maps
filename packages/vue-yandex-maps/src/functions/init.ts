@@ -99,8 +99,19 @@ export function initYmaps() {
             script.setAttribute(key, scriptAttributes[key]);
         }
 
+        let timeout: NodeJS.Timeout | undefined;
+
+        const waitDuration = yandexMapSettings.value.mapsScriptWaitDuration;
+
+        if (waitDuration !== false) {
+            timeout = setTimeout(() => {
+                rej(new YandexMapException('Was not able to wait for script initialization in initYmaps. You can change this behavior by using mapsScriptWaitDuration.'));
+            }, typeof waitDuration === 'number' ? waitDuration : 5000);
+        }
+
         document.head.appendChild(script);
         script.onload = async () => {
+            clearTimeout(timeout);
             try {
                 await yandexMapYmaps3().ready;
 
@@ -154,6 +165,7 @@ export function initYmaps() {
         };
         script.onerror = e => {
             yandexMapLoadError.value = e;
+            yandexMapLoadStatus.value = 'error';
             rej(e);
         };
     });

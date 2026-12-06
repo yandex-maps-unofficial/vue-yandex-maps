@@ -84,13 +84,22 @@ export default defineConfig({
                         link: '/components/',
                     },
                     {
-                        text: 'Переход с 2.x',
-                        link: '/guide/migration/v2',
-                    },
-                    {
-                        text: 'Переход с 0.x/1.x',
-                        link: '/guide/migration/old',
-                    },
+                        text: 'Миграция',
+                        items: [
+                            {
+                                text: 'Переход с 3.0 на 3.1',
+                                link: '/guide/migration/v3.0',
+                            },
+                            {
+                                text: 'Переход с 2.x',
+                                link: '/guide/migration/v2',
+                            },
+                            {
+                                text: 'Переход с 0.x/1.x',
+                                link: '/guide/migration/old',
+                            },
+                        ]
+                    }
                 ],
             },
             {
@@ -173,28 +182,38 @@ export default defineConfig({
                         link: '/guide/issues',
                     },
                     {
-                        text: 'Переход с 2.х',
-                        link: '/guide/migration/v2',
-                    },
-                    {
-                        text: 'Переход с 0.x/1.x',
-                        link: '/guide/migration/old',
-                        collapsed: true,
+                        text: 'Миграция',
+                        link: '/guide/migration/v3.0',
                         items: [
                             {
-                                text: 'Общие принципы перехода',
+                                text: 'Переход с 3.0 на 3.1',
+                                link: '/guide/migration/v3.0',
+                            },
+                            {
+                                text: 'Переход с 2.x',
+                                link: '/guide/migration/v2',
+                            },
+                            {
+                                text: 'Переход с 0.x/1.x',
                                 link: '/guide/migration/old',
+                                collapsed: true,
+                                items: [
+                                    {
+                                        text: 'Общие принципы перехода',
+                                        link: '/guide/migration/old',
+                                    },
+                                    {
+                                        text: 'Переход с 0.x',
+                                        link: '/guide/migration/v0',
+                                    },
+                                    {
+                                        text: 'Переход с 1.x',
+                                        link: '/guide/migration/v1',
+                                    },
+                                ],
                             },
-                            {
-                                text: 'Переход с 0.x',
-                                link: '/guide/migration/v0',
-                            },
-                            {
-                                text: 'Переход с 1.x',
-                                link: '/guide/migration/v1',
-                            },
-                        ],
-                    },
+                        ]
+                    }
                 ],
             },
             {
