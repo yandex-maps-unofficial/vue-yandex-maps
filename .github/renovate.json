@@ -4,7 +4,9 @@
   ],
   "prConcurrentLimit": 0,
   "semanticCommits": "disabled",
-  "dependencyDashboardOSVVulnerabilitySummary": "all",
+  "dependencyDashboard": {
+    "osvVulnerabilitySummary": "all"
+  },
   "osvVulnerabilityAlerts": true,
   "rebaseWhen": "behind-base-branch",
   "packageRules": [
@@ -111,7 +113,7 @@
     "commitMessageSuffix": "chore(deps-security)"
   },
   "constraints": {
-    "node": "24.18.0"
+    "node": "26.14.0"
   },
   "minimumReleaseAge": "1 day"
 }
