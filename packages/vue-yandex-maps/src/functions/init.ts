@@ -55,7 +55,7 @@ export function initYmaps() {
                 // Stopping watcher
                 watcher();
 
-                if (val === 'error') rej(yandexMapLoadError);
+                if (val === 'error') rej(yandexMapLoadError.value);
                 if (val === 'loaded') res();
             }, {
                 immediate: true,
@@ -100,16 +100,30 @@ export function initYmaps() {
 
         let timeout: NodeJS.Timeout | undefined;
 
-        const waitDuration = yandexMapSettings.value.mapsScriptWaitDuration;
+        const failScriptLoad = (error: NonNullable<typeof yandexMapLoadError.value>) => {
+            if (yandexMapScript.value !== script) return;
+
+            clearTimeout(timeout);
+            script.onload = null;
+            script.onerror = null;
+            script.remove();
+            yandexMapScript.value = null;
+            yandexMapLoadError.value = error;
+            yandexMapLoadStatus.value = 'error';
+            rej(error);
+        };
+
+        const waitDuration = settings.mapsScriptWaitDuration;
 
         if (waitDuration !== false) {
             timeout = setTimeout(() => {
-                rej(new YandexMapException('Was not able to wait for script initialization in initYmaps. You can change this behavior by using mapsScriptWaitDuration.'));
+                failScriptLoad(new YandexMapException('Was not able to wait for script initialization in initYmaps. You can change this behavior by using mapsScriptWaitDuration.'));
             }, typeof waitDuration === 'number' ? waitDuration : 5000);
         }
 
-        document.head.appendChild(script);
         script.onload = async () => {
+            if (yandexMapScript.value !== script) return;
+
             clearTimeout(timeout);
             try {
                 await yandexMapYmaps3().ready;
@@ -162,11 +176,8 @@ export function initYmaps() {
                 rej(e);
             }
         };
-        script.onerror = e => {
-            yandexMapLoadError.value = e;
-            yandexMapLoadStatus.value = 'error';
-            rej(e);
-        };
+        script.onerror = failScriptLoad;
+        document.head.appendChild(script);
     });
 }
 
