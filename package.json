@@ -12,6 +12,7 @@
         "run:astro": "yarn workspace vue-yandex-maps build && yarn workspace example-astro dev",
         "lint": "eslint . --max-warnings 0",
         "lint:fix": "yarn lint --fix",
+        "test:dom": "node --test tests/marker-dom.test.mjs",
         "check": "yarn lint && yarn build && yarn docs:build",
         "publish": "yarn lint && yarn build && yarn workspace vue-yandex-maps npm:publish"
     },
@@ -30,8 +31,13 @@
         "eslint-plugin-vue": "10.13.0",
         "typescript": "6.0.3",
         "vite": "8.4.1",
-        "vitepress": "1.6.4",
+        "vitepress": "2.0.0-alpha.21",
+        "vue": "^3.6.0-rc.18",
         "vue-eslint-parser": "10.5.1"
+    },
+    "resolutions": {
+        "vue": "3.6.0-rc.18",
+        "@vue/compiler-sfc": "3.6.0-rc.18"
     },
     "workspaces": [
         "packages/*",

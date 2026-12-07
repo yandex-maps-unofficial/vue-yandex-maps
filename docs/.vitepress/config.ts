@@ -80,6 +80,10 @@ export default defineConfig({
                         link: '/guide/configuration',
                     },
                     {
+                        text: 'Vapor Mode',
+                        link: '/guide/vapor',
+                    },
+                    {
                         text: 'Общие принципы компонентов',
                         link: '/components/',
                     },
@@ -172,6 +176,10 @@ export default defineConfig({
                     {
                         text: 'Конфигурация',
                         link: '/guide/configuration',
+                    },
+                    {
+                        text: 'Vapor Mode',
+                        link: '/guide/vapor',
                     },
                     {
                         text: 'Начало работы',
@@ -580,6 +588,10 @@ export default defineConfig({
                             {
                                 text: 'Элементы управления',
                                 link: '/examples/map/controls',
+                            },
+                            {
+                                text: 'Проекции карты',
+                                link: '/examples/map/projections',
                             },
                             {
                                 text: 'Мини карта',
