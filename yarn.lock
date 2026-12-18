@@ -3674,6 +3674,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@volar/language-core@npm:2.4.34":
+  version: 2.4.34
+  resolution: "@volar/language-core@npm:2.4.34"
+  dependencies:
+    "@volar/source-map": "npm:2.4.34"
+  checksum: 10/995fa36fa8f703fa72e2e54d23399f5f7aac964e778e2b52411ce942dfbce4a1456f65243bbbe3c900b73e52382b9eb8d857c233c2941c4f6a09ea761092a740
+  languageName: node
+  linkType: hard
+
 "@volar/language-service@npm:2.4.32":
   version: 2.4.32
   resolution: "@volar/language-service@npm:2.4.32"
@@ -3691,6 +3700,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@volar/language-service@npm:2.4.34":
+  version: 2.4.34
+  resolution: "@volar/language-service@npm:2.4.34"
+  dependencies:
+    "@volar/language-core": "npm:2.4.34"
+    vscode-languageserver-protocol: "npm:^3.17.5"
+    vscode-languageserver-textdocument: "npm:^1.0.11"
+    vscode-uri: "npm:^3.0.8"
+  peerDependencies:
+    typescript: <7
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/44393f89331dc79426a70f7a916457213ace839201358d5d3c23ef3b359739ce4d6a1f24327e0ec208015af59bb5bc8ad8787f18a50bf62bcc777902a84c87be
+  languageName: node
+  linkType: hard
+
 "@volar/source-map@npm:2.4.32":
   version: 2.4.32
   resolution: "@volar/source-map@npm:2.4.32"
@@ -3698,7 +3724,31 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@volar/typescript@npm:2.4.32, @volar/typescript@npm:^2.4.26":
+"@volar/source-map@npm:2.4.34":
+  version: 2.4.34
+  resolution: "@volar/source-map@npm:2.4.34"
+  checksum: 10/701a400b8f25b1cadb1172f1fd9502f11860d0a60ab5ced1c740fc5ecfe8185af050b9fa80d8a1f9148d05e2dc44334bc940b0d0bc1ac52ef49ba805da8e2f02
+  languageName: node
+  linkType: hard
+
+"@volar/typescript@npm:2.4.34":
+  version: 2.4.34
+  resolution: "@volar/typescript@npm:2.4.34"
+  dependencies:
+    "@volar/language-core": "npm:2.4.34"
+    "@volar/language-service": "npm:2.4.34"
+    path-browserify: "npm:^1.0.1"
+    vscode-uri: "npm:^3.0.8"
+  peerDependencies:
+    typescript: <7
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/e566aaef90ced4c35aa5258e4ada0447fb0af806672a9f444b122d6085fb59e05f2acd535876ba7902b5a1f6b746f89f727b19326e13b4c92b2fd4a43f9d3871
+  languageName: node
+  linkType: hard
+
+"@volar/typescript@npm:^2.4.26":
   version: 2.4.32
   resolution: "@volar/typescript@npm:2.4.32"
   dependencies:
@@ -3956,6 +4006,21 @@ __metadata:
     path-browserify: "npm:^1.0.1"
     picomatch: "npm:^4.0.4"
   checksum: 10/2d5bb679ba37ef25a58d689a2ac3170b8c79bd7c184cad8f02522d24dc5a01778cf2e4e53640a301868b301c7940f5ed51bceebf298cf3bcec51fd873a6f7d2e
+  languageName: node
+  linkType: hard
+
+"@vue/language-core@npm:3.4.3":
+  version: 3.4.3
+  resolution: "@vue/language-core@npm:3.4.3"
+  dependencies:
+    "@volar/language-core": "npm:2.4.34"
+    "@vue/compiler-dom": "npm:^3.5.0"
+    "@vue/shared": "npm:^3.5.0"
+    alien-signals: "npm:^3.2.1"
+    muggle-string: "npm:^0.4.1"
+    path-browserify: "npm:^1.0.1"
+    picomatch: "npm:^4.0.4"
+  checksum: 10/dc04156ff503d9e2e59c2d14019fba1377f6463325df9cc8e2b2a03dcf5e0b8055af2eb26ed14bedf7c4e92ac291c38dadd69edfa0dfdebe696dd31fe30562ad
   languageName: node
   linkType: hard
 
@@ -5998,7 +6063,7 @@ __metadata:
     "@types/node": "npm:26.6.11"
     examples: "workspace:*"
     nuxt: "npm:4.7.1"
-    vue-tsc: "npm:3.4.0"
+    vue-tsc: "npm:3.4.3"
     vue-yandex-maps: "workspace:*"
   languageName: unknown
   linkType: soft
@@ -6015,7 +6080,7 @@ __metadata:
     typescript: "npm:6.0.3"
     vite: "npm:8.4.1"
     vue: "npm:3.5.47"
-    vue-tsc: "npm:3.4.0"
+    vue-tsc: "npm:3.4.3"
     vue-yandex-maps: "workspace:*"
   languageName: unknown
   linkType: soft
@@ -6039,7 +6104,7 @@ __metadata:
     typescript: "npm:6.0.3"
     vite: "npm:8.4.1"
     vue: "npm:3.5.47"
-    vue-tsc: "npm:3.4.0"
+    vue-tsc: "npm:3.4.3"
     vue-yandex-maps: "workspace:*"
   languageName: unknown
   linkType: soft
@@ -10663,17 +10728,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue-tsc@npm:3.4.0":
-  version: 3.4.0
-  resolution: "vue-tsc@npm:3.4.0"
+"vue-tsc@npm:3.4.3":
+  version: 3.4.3
+  resolution: "vue-tsc@npm:3.4.3"
   dependencies:
-    "@volar/typescript": "npm:2.4.32"
-    "@vue/language-core": "npm:3.4.0"
+    "@volar/typescript": "npm:2.4.34"
+    "@vue/language-core": "npm:3.4.3"
   peerDependencies:
     typescript: ">=5.0.0"
   bin:
     vue-tsc: ./bin/vue-tsc.js
-  checksum: 10/cc427fca7193a4eebdcd16cbcb68dbd555e983c629cd1c47470f749cc5e8b5f458125b8ecfdbfe3ac1b1172fb08b3a74b49f8a657610f21e65b3a583ac4e5840
+  checksum: 10/51c1597742096c02e6152c3d5a795ba09137d8ceec66b2b3c6ad43721c261ec9bb9c756a4563d3a9b59754a1c44696e54484e07e4c33040194e0a02f40ea1a5a
   languageName: node
   linkType: hard
 
@@ -10727,7 +10792,7 @@ __metadata:
     vite-plugin-dts: "npm:5.1.2"
     vite-plugin-lib-inject-css: "npm:2.2.2"
     vue: "npm:3.5.47"
-    vue-tsc: "npm:3.4.0"
+    vue-tsc: "npm:3.4.3"
   peerDependencies:
     "@yandex/ymaps3-cartesian-projection": ">=0.0.7"
     "@yandex/ymaps3-clusterer": ">=0.0.13"
